@@ -237,6 +237,7 @@ See also:
 #### Cybersecurity
 
 * [D3FEND](https://d3fend.mitre.org/resources/ontology/) - An ontology of cybersecurity countermeasures by MITRE.
+* [Open Bot Ontology](https://github.com/WebDecoy/open-bot-ontology) - An OWL 2 DL ontology of web crawlers, AI agents, and HTTP tools that describes operators, request triggers, and published verification methods.
 * [Unified Cyber Ontology (UCO)](https://unifiedcyberontology.org/) - A community-developed ontology which is intended to serve as a consistent foundation for standardized information representation across the cyber security domain/ecosystem.
 
 #### Energy
