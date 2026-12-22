@@ -218,6 +218,7 @@ See also:
 #### Biology, Medicine & Health
 
 * [Gene Ontology (GO)](http://geneontology.org/) -  The world’s largest source of information on the functions of genes.
+* [Open Medical Reasoning](https://github.com/neurosymbolic-ai/open-medical-reasoning) - CC-BY-4.0 clinical and pharmacological RDF/SKOS ontologies (including a 34,658-triple WHO ATC drug-drug interaction graph across 7,536 ATC codes) paired with W3C DCAT JSON-LD metadata and deterministic Datalog rules.
 * [Uberon](http://obofoundry.org/ontology/uberon) - All body parts across all animals.
 
 See also:
