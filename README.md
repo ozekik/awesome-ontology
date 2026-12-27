@@ -68,6 +68,7 @@ See also:
 * [yamlpyowl](https://github.com/cknoll/yamlpyowl) - Python based YAML-to-OWL-converter.
 * [owl-cli](https://github.com/atextor/owl-cli) - Command line tool for ontology engineering (diagram generation, read/write documents in various formats and OWL DL reasoning).
 * [Helix Foundry](https://github.com/HelixDB/helix-foundry) - Go/TypeScript app that connects databases, tools and documents, let an agent draft an ontology over them, and loads it into a graph users can explore and query, with every value traced to its source.
+* [OpenOntologyAgent](https://github.com/OntoForgeLab/OpenOntologyAgent) - Uses a versioned snapshot of business objects, relationships and rules to generate web apps and verify their output in a browser.
 
 Generic RDF tools:
 
