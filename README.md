@@ -138,6 +138,7 @@ See also:
 * <http://www.ontologydesignpatterns.org/ont/> in [OntologyDesignPatterns.org](http://ontologydesignpatterns.org/) (ODP)
 * [IEEE P3195 Ontology Standards Working Group](https://sagroups.ieee.org/oswg/)
 * [ohi](https://ohi.dev/) - Open-source ontology package manager and registry. Search 840+ ontologies and download them as OWL, RDFS, SHACL, Ossie or LinkML.
+* [Axiomata Atlas](https://thompsonaxiomata.com/atlas/) - An open registry of ontologies and semantic web standards, with license checks and side-by-side comparisons.
 
 Archived or inactive:
 
